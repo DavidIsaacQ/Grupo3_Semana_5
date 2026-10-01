@@ -1,0 +1,13 @@
+1. Averiguar todo sobre expresiones regulares, 
+son patrones que deben cumplir una cadea por ejemplo: el correo (tiene un alfanumerico seguido de un @ y el dominio que también es string alfanumerico finalmente un punto com etc.)
+
+2. mostrar mac, ip, ip publica etc para verificar que es mi maquina.
+instalar SQL Server versión 2025 developer edition, SQL server management studio (ssms)
+descargar 2 bases de datos del mismo Microsoft: adventureworks.bak adventureworksDW.bak
+
+RECOMENDACIÓN: Una vez instalado, ir a servivicios de Windows y ubicar sql server y poner ejecución manual.
+
+hasta hacer un select a una tabla.
+
+
+mandarle a su correo de upn de mi correo upn

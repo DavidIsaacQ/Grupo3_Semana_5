@@ -1,2 +1,42 @@
 https://docs.google.com/presentation/d/1I7pQVVl-PcebKjU_mFLAVo2WgIqX2T1I/edit?usp=sharing&ouid=100107230601611415472&rtpof=true&sd=true
 
+
+ntegrante 1: Rubén Darío Vargas Campián (Diapositivas 1, 2 y 5 — ~1.5 min)
+Diapositiva 1 (Portada):
+
+"Buenas noches profesor, compañeros. Somos el grupo conformado por Abner Guiop, Rodolfo Muñante, David Quispe y quien les habla, Rubén Vargas. Presentamos el avance de nuestro prototipo de Mesa de Partes Digital para la Municipalidad Distrital de San Juan de Lurigancho."
+
+Diapositiva 2 (Contexto y Problema):
+
+"A partir de una observación real en la Mesa de Partes Virtual de la MDSJL, identificamos demoras en la confirmación formal y riesgos de ingreso de datos erróneos. Para resolverlo, diseñamos una aplicación en consola en Python que asigna códigos correlativos al instante (EXP-001), valida estrictamente los datos del ciudadano y guarda la información de forma persistente."
+
+Diapositiva 5 (Código 1: Menú y Flujo Principal):
+
+"Aquí vemos el núcleo del sistema en main.py. Al iniciar, carga automáticamente los registros previos desde el archivo de texto para no perder datos entre sesiones, y luego entra en un bucle while True que controla las cuatro opciones principales del menú mediante llamadas modulares."
+
+Integrante 2: Abner Jhonny Guiop Tucto (Diapositivas 3 y 4 — ~1.5 min)
+Diapositiva 3 (Arquitectura Modular):
+
+"Para evitar que los cuatro integrantes pisemos el mismo código al trabajar en paralelo en GitHub, dividimos el proyecto en cuatro módulos independientes: main.py para el control general, validaciones.py para filtros de entrada, operaciones.py para la lógica de negocio y persistencia.py para el manejo de archivos."
+
+Diapositiva 4 (Estructura de 8 Arreglos Paralelos):
+
+"Toda la información se gestiona mediante 8 listas paralelas vinculadas por el mismo índice: codigos, dnis, nombres, apellidos, correos, telefonos, asuntos y descripciones. Todos se almacenan como str (cadenas de texto), incluyendo el DNI y el teléfono, porque son identificadores y no valores matemáticos; usar int borraría los ceros a la izquierda en DNI reales y provocaría caídas si el usuario digita letras."
+
+Integrante 3: Rodolfo Muñante Padilla (Diapositiva 6 — ~1 min)
+Diapositiva 6 (Código 2: Validaciones de Entrada):
+
+"En el módulo validaciones.py implementamos bucles de control que impiden registrar trámites incompletos o mal formateados. Por ejemplo, solicitar_dni() y solicitar_telefono() usan .strip() para limpiar espacios y exigen mediante len() y .isdigit() que tengan exactamente 8 y 9 dígitos numéricos respectivamente antes de continuar."
+
+Integrante 4: David Isaac Quispe Medina (Diapositivas 7, 8 y 9 — ~1.5 min)
+Diapositiva 7 (Código 3: Ordenamiento Burbuja):
+
+"En operaciones.py aplicamos el algoritmo de Ordenamiento Burbuja sobre la lista codigos. Lo más importante es que cada vez que detecta dos códigos desordenados e intercambia sus posiciones, realiza el mismo intercambio simultáneo en los otros 7 arreglos paralelos para mantener la integridad de cada expediente."
+
+Diapositiva 8 (Código 4: Persistencia en Archivos):
+
+"Para que los datos no se pierdan al cerrar la consola, persistencia.py guarda cada expediente en una línea de expedientes.txt separando los 8 campos con el carácter barra vertical (|), y al reiniciar el programa vuelve a poblar las listas."
+
+Diapositiva 9 (Gestión Ágil Scrum y Avance):
+
+"Finalmente, gestionamos el desarrollo bajo Scrum con 8 Historias de Usuario divididas en subtareas en Trello y control de versiones progresivo en GitHub, donde cada integrante aporta commits equilibrados en su módulo. Gracias profesor, quedamos atentos a sus observaciones."
